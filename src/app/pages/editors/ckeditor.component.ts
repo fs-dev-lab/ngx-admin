@@ -20,6 +20,6 @@ import 'ckeditor';
     </nga-card>
   `,
 })
-export class NgxCKEditorComponent {
+export class CKEditorComponent {
 
 }
