@@ -2,12 +2,13 @@
 
 @include nga-install-root-component() {
 
-  nga-sidebar {
+  nga-sidebar.menu-sidebar {
 
     margin-top: nga-theme(sidebar-header-gap);
 
     /deep/ .main-container {
-      height: calc(#{nga-theme(sidebar-height)} - #{nga-theme(header-height)} - #{nga-theme(sidebar-header-gap)})!important;
+      height:
+        calc(#{nga-theme(sidebar-height)} - #{nga-theme(header-height)} - #{nga-theme(sidebar-header-gap)}) !important;
       border-top-right-radius: 0.75rem;
     }
 

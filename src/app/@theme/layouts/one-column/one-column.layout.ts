@@ -10,7 +10,7 @@ import { Component } from '@angular/core';
         <ngx-header></ngx-header>
       </nga-layout-header>
 
-      <nga-sidebar responsive>
+      <nga-sidebar class="menu-sidebar" tag="menu-sidebar" responsive>
         <nga-sidebar-header>
           <button class="btn btn-hero-success main-btn">
             <i class="ion ion-social-github"></i> <span>Support Us</span>
